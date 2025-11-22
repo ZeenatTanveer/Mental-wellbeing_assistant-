@@ -1,0 +1,8 @@
+gradio
+faiss-cpu
+sentence-transformers
+PyPDF2
+requests
+tqdm
+numpy
+pandas
